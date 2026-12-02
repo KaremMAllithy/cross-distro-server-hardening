@@ -34,7 +34,7 @@ done < "$USERS_FILE"
 
 mkdir -p /srv/dev_workspace
 chown root:developers /srv/dev_workspace
-chmod 2770 /srv/dev_workspace
+chmod 3770 /srv/dev_workspace
 
 echo "%sysadmins ALL=(ALL) ALL" > /etc/sudoers.d/sysadmins
 chmod 440 /etc/sudoers.d/sysadmins
