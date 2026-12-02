@@ -1,0 +1,4 @@
+ali:developers
+sara:developers
+omar:sysadmins
+khaled:sysadmins
